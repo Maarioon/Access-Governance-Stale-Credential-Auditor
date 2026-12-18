@@ -19,7 +19,7 @@ provider "aws" {
   default_tags {
     tags = {
       ManagedBy = "terraform"
-      Stack     = "iam-access-governance"
+      Stack     = "Access-Governance-Stale-Credential-Auditor"
     }
   }
 }

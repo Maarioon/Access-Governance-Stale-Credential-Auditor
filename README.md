@@ -1,4 +1,4 @@
-# iam-access-governance
+# Access-Governance-Stale-Credential-Auditor
 
 A scheduled auditor for IAM hygiene. Once a day it reads the IAM credential report and role last-used data, applies a small set of rules, writes a dated report to S3 and sends **HIGH** findings to an SNS security topic.
 
