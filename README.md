@@ -1,6 +1,6 @@
 # Access-Governance-Stale-Credential-Auditor
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 A scheduled auditor for IAM hygiene. Once a day it reads the IAM credential report and role last-used data, applies a small set of rules, writes a dated report to S3 and sends **HIGH** findings to an SNS security topic.
 
